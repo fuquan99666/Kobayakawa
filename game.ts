@@ -380,6 +380,7 @@ export class KobayakawaMatch {
   private legalAdds(player: KbPlayer, currentBet: number): number[] {
     const maxAdditional = Math.min(BET_CAP - player.bet, player.chips);
     if (maxAdditional <= 0) return [];
+    if (!this.canFold(player)) return [1];
     const adds: number[] = [];
     if (player.state === 'active') {
       const call = Math.max(0, currentBet - player.bet);
