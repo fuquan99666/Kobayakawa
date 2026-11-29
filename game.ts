@@ -15,7 +15,7 @@ import type {
 
 const TOTAL_ROUNDS = 5;
 const BET_CAP = 3;
-const STARTING_CHIPS = 5;
+const STARTING_CHIPS = 10;
 const ROUND_INCOME = 1;
 const MIN_PLAYERS = 3;
 const MAX_PLAYERS = 8;
